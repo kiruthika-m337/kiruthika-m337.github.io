@@ -164,7 +164,17 @@
       "imageAlt": "Harvesting drone aerodynamic and mechanical prototype schematic",
       "description": "Conceptualized an autonomous quadcopter drone equipped with lightweight robotic fruit-picking grippers, precision computer vision detection, and gentle crop-collection mechanisms. Presented at an inter-college hackathon and selected for Smart India Hackathon (SIH) nomination.",
       "skills": ["Precision Agriculture", "Drone Prototyping", "CAD Design", "SIH Selection", "Technical Pitching"]
-    }
+    },
+    {
+  "id": "ai-food-safety-inspection",
+  "title": "AI Food Safety Inspection using Prompt Engineering",
+  "status": "Completed",
+  "role": "Project Creator",
+  "image": "images/food safety/food-safety.png",
+  "imageAlt": "AI Food Safety Inspection project folder structure",
+  "description": "Built an AI-assisted food safety inspection toolkit using prompt engineering, with a prompt library, inspection checklists, AI testing results and sample inspection reports. Developed after completing the AWS Fundamentals of Prompt Engineering course.",
+  "skills": ["Prompt Engineering", "Food Safety Inspection", "Quality Assurance", "AI Testing"]
+}
   ],
   "experience": [
     {
